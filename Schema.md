@@ -8,9 +8,6 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-- index on `username, unique: true`
-- index on `email, unique: true`
-- index on `session_token, unique: true`
 - User has many Videos
 - User has many comments through Video
 - User has many likes through Video
