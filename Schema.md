@@ -12,6 +12,8 @@
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 - User has many Videos
+- User has many comments through Video
+- User has many likes through Video
 
 
 # Videos
@@ -19,7 +21,9 @@
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | title          | string    | not null |
-| uploader_id | integer    | not null, indexed, foreign key |
+| description         | text    | not null |
+| user_id | integer    | not null, indexed, foreign key |
+| like_id | integer    | not null, indexed, foreign key |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
@@ -33,11 +37,14 @@
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | body          | text    | not null |
-| author_id | integer    | not null, indexed, foreign key |
+| parent_comment_id | integer    | foreign key |
+| user_id | integer    | not null, indexed, foreign key |
+| video_id | integer    | not null, indexed, foreign key |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
 - Comment belongs to User
+- Comment belongs to Video
 - Comment has many Likes
 
 # Likes
@@ -45,10 +52,7 @@
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | user_id | integer    | not null, indexed, foreign key |
-| video_id | integer    | not null, indexed, foreign key |
-| author_id | integer    | not null, indexed, foreign key |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-- Likes belongs to Video
 - Likes belong to User
