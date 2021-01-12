@@ -20,7 +20,6 @@
 | title          | string    | not null |
 | description         | text    | not null |
 | user_id | integer    | not null, indexed, foreign key |
-| like_id | integer    | not null, indexed, foreign key |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
