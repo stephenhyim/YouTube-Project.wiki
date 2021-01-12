@@ -83,7 +83,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    videoForm: ["Title/Description cannot be blank", Video file too large],
+    videoForm: ["Title/Description cannot be blank", "Video file too large"],
   },
   session: { currentUserId: 25 }
 }
