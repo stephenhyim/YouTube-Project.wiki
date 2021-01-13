@@ -82,7 +82,7 @@
     modal: true/false // upload video popup?
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    login: ["Incorrect username/password combination", "Password must be at least 6 characters", "Email has been taken"],
     videoForm: ["Title/Description cannot be blank", "Video file too large"],
   },
   session: { currentUserId: 25 }
