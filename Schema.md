@@ -2,11 +2,12 @@
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
-| username        | string    | not null, indexed, primary key     |
-| email           | string    | not null, unique |
-| name           | string    | not null |
+| username        | string    | not null, unique, indexed - using username in place of email     |
+| firstname           | string    | not null |
+| lastname           | string    | not null |
+| phonenumber           | integer    | (optional) - no constraints |
 | birthdate           | date    | not null |
-| gender           | radio    | not null |
+| gender           | string    | not null |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
