@@ -2,10 +2,10 @@
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
-| username        | string    | not null, unique, indexed - using username in place of email     |
+| email        | string    | not null, unique, indexed   |
 | firstname           | string    | not null |
 | lastname           | string    | not null |
-| phonenumber           | integer    | (optional) - no constraints |
+| phone_number           | integer    | (optional) - no constraints |
 | birthdate           | date    | not null |
 | gender           | string    | not null |
 | password_digest | string    | not null                  |
