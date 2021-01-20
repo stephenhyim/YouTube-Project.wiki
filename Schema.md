@@ -3,6 +3,7 @@
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | email        | string    | not null, unique, indexed   |
+| nickname        | string    | unique, indexed   |
 | firstname           | string    | not null |
 | lastname           | string    | not null |
 | phone_number           | integer    | (optional) - no constraints |
