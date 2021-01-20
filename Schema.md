@@ -2,7 +2,11 @@
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
-| email           | string    | not null, indexed, unique |
+| username        | string    | not null, indexed, primary key     |
+| email           | string    | not null, unique |
+| name           | string    | not null |
+| birthdate           | date    | not null |
+| gender           | radio    | not null |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
@@ -33,7 +37,7 @@
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | body          | text    | not null |
-| parent_comment_id | integer    | foreign key |
+| parent_comment_id | integer    | foreign key, index |
 | user_id | integer    | not null, indexed, foreign key |
 | video_id | integer    | not null, indexed, foreign key |
 | created_at      | datetime  | not null                  |
